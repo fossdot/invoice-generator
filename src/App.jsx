@@ -54,6 +54,10 @@ export default function App() {
           <button className="btn btn--primary" onClick={handleDownload} disabled={downloading}>
             {downloading ? 'Generating…' : 'Download PDF'}
           </button>
+          <p className="app__privacyNote">
+            <strong>Privacy:</strong> everything runs entirely in your browser — no invoice data
+            is ever stored, logged, or sent to a server.
+          </p>
         </div>
       </header>
       <div className="app__body">
